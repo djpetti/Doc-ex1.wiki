@@ -1,6 +1,6 @@
 #Test Wiki Page
 
-The following commands creates a new directory, enters it, and makes a binary dump of an image file.
+The following command creates a new directory, enters it, and makes a binary dump of an image file.
 
 ```
 mkdir Test
